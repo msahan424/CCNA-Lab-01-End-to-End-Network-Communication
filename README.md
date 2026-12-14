@@ -165,13 +165,13 @@ ip route 10.12.0.0 255.255.255.0 10.45.0.4
 
 I verified the routes using `show ip route`. The `S` code indicates a static route; `[1/0]` indicates administrative distance 1 and metric 0. Both forward and return paths are required for bidirectional communication.
 
-![R2 static route](screenshots/13-r2-static-route.png)
+![R2 static route](13-r2-static-route.png)
 
-![R3 static routes](screenshots/14-r3-static-routes.png)
+![R3 static routes](14-r3-static-routes.png)
 
-![R4 static routes](screenshots/15-r4-static-routes.png)
+![R4 static routes](15-r4-static-routes.png)
 
-![R5 static route](screenshots/16-r5-static-route.png)
+![R5 static route](16-r5-static-route.png)
 
 ## 6. End-to-end verification
 
