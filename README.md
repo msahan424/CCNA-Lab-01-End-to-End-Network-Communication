@@ -123,7 +123,9 @@ However, the first end-to-end ping failed with `Destination host unreachable` fr
 
 I used `show ip route` to diagnose the failure. R2 had only connected and local routes, with no route to 10.5.0.0/24 and no default route.
 
-![R2 routing table before static routes](screenshots/12-r2-before-routing.png)
+![R2 routing table before static routes](12-r2-before-routing.png)
+
+This isolated the problem to Layer 3 routing rather than the local Ethernet connection. An earlier neighbour ping showed 80% success; initial ARP resolution is a plausible explanation, but it was not independently confirmed.
 
 This isolated the problem to Layer 3 routing rather than the local Ethernet connection. An earlier neighbour ping showed 80% success; initial ARP resolution is a plausible explanation, but it was not independently confirmed.
 
