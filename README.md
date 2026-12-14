@@ -184,7 +184,7 @@ From Host A, I ran `ping 10.5.0.51` again after routing was configured.
 | Round-trip minimum / maximum / average | 1 / 2 / 1 ms |
 | Reply TTL | 124 |
 
-![Before and after static routing](screenshots/17-end-to-end-ping.png)
+![Before and after static routing](17-end-to-end-ping.png)
 
 The TTL of 124 is consistent with four router hops from an initial TTL of 128. Layer 2 switches do not decrement IP TTL.
 
@@ -192,17 +192,17 @@ The TTL of 124 is consistent with four router hops from an initial TTL of 128. L
 
 I enabled the HTTP service on Server 1 and opened `http://10.5.0.51` from Host A's web browser. This confirmed that application traffic works across the routed network, not just ICMP.
 
-![HTTP page loaded from Host A](screenshots/18-http-browser.png)
+![HTTP page loaded from Host A](18-http-browser.png)
 
 ## 8. Simulation Mode and packet analysis
 
 I used the ARP, TCP and HTTP filters and stepped through events using Capture/Forward. The event list confirms the TCP packet travelled through the expected devices.
 
-![TCP packet journey](screenshots/19-simulation-events.png)
+![TCP packet journey](19-simulation-events.png)
 
-![OSI inbound and outbound layers at Server 1](screenshots/20-server-osi.png)
+![OSI inbound and outbound layers at Server 1](20-server-osi.png)
 
-![Inbound Ethernet and IPv4 headers at Server 1](screenshots/21-server-ip-header.png)
+![Inbound Ethernet and IPv4 headers at Server 1](21-server-ip-header.png)
 
 ### TCP three-way handshake
 
@@ -217,11 +217,11 @@ I used the ARP, TCP and HTTP filters and stepped through events using Capture/Fo
 
 The SYN flag initiates the connection and consumes one sequence number. SYN-ACK acknowledges the client's SYN and sends the server's own SYN. The final ACK completes the handshake when received by the server.
 
-![SYN](screenshots/22-tcp-syn.png)
+![SYN](22-tcp-syn.png)
 
-![SYN-ACK](screenshots/23-tcp-syn-ack.png)
+![SYN-ACK](23-tcp-syn-ack.png)
 
-![ACK](screenshots/24-tcp-ack.png)
+![ACK](24-tcp-ack.png)
 
 ### HTTP request and response
 
