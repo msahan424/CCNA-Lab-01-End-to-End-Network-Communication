@@ -56,9 +56,7 @@ no shutdown
 end
 ```
 
-![DCE identification](06-dce-verification.png)
 
-![Clock configuration and neighbour ping](07-clock-rate-and-ping.png)
 ## 3. IPv4 addressing plan
 
 | Device | Interface | IPv4 address | Prefix | Default gateway |
@@ -101,9 +99,15 @@ copy running-config startup-config
 
 `enable` enters privileged EXEC mode; `configure terminal` enters global configuration mode; `interface` selects a port; `ip address` assigns its IPv4 address and mask; `no shutdown` enables the interface. `show ip interface brief` verifies its status, and copying the running configuration saves the settings for the next boot.
 
-![R2 interfaces up/up](screenshots/04-r2-interfaces.png)
+![R2 interfaces up/up](04-r2-interfaces.png)
 
-Additional interface evidence: [R4 serial interface up/up](screenshots/08-r4-interfaces.png) and [ISP interface up/up](screenshots/09-isp-interfaces.png).
+### R4 Interface Verification
+
+![R4 serial interface up/up](08-r4-interfaces.png)
+
+### ISP Interface Verification
+
+![ISP interface up/up](09-isp-interfaces.png)
 
 ## 4. Troubleshooting before static routing
 
