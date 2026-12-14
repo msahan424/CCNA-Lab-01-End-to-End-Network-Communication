@@ -42,9 +42,9 @@ The switch port numbers above reflect the planned cabling; the screenshots do no
 
 I installed HWIC-2T modules in slot 3 on R3 and R4 to provide serial interfaces. This reproduces the serial WAN segment in the study topology and allows comparison of Ethernet and Cisco HDLC encapsulation.
 
-![HWIC-2T installed](screenshots/02-serial-module.png)
+![HWIC-2T installed](02-serial-module.png)
 
-![Serial interfaces detected by IOS](screenshots/03-serial-interfaces.png)
+![Serial interfaces detected by IOS](03-serial-interfaces.png)
 
 I verified the DCE side using `show controllers serial 0/3/0`. R3 provides the clock signal, while R4 is the DTE side. I selected a clock rate of 64,000 bps for demonstration; the original simulated clock rate was 2 Mbps.
 
