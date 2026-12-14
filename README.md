@@ -237,9 +237,9 @@ The SYN flag initiates the connection and consumes one sequence number. SYN-ACK 
 | TCP flags | PSH + ACK | PSH + ACK |
 | IPv4 total length | 118 bytes | 491 bytes |
 
-![HTTP request at Host A](screenshots/25-http-request.png)
+![HTTP request at Host A](25-http-request.png)
 
-![HTTP response](screenshots/26-http-response.png)
+![HTTP response](26-http-response.png)
 
 The response contains `Content-Length: 369` and `Connection: close`. The content length describes the HTTP message body, not the entire IP packet. Packet Tracer is a simulator, and its displayed header values are not a substitute for a wire-level capture. In particular, the request length and subsequent acknowledgment number shown by the simulator should not be used to infer an exact HTTP payload byte count without further validation.
 
