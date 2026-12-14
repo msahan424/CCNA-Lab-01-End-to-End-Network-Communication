@@ -56,10 +56,9 @@ no shutdown
 end
 ```
 
-![DCE identification](screenshots/06-dce-verification.png)
+![DCE identification](06-dce-verification.png)
 
-![Clock configuration and neighbour ping](screenshots/07-clock-rate-and-ping.png)
-
+![Clock configuration and neighbour ping](07-clock-rate-and-ping.png)
 ## 3. IPv4 addressing plan
 
 | Device | Interface | IPv4 address | Prefix | Default gateway |
