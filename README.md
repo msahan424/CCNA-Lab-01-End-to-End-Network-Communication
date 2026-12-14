@@ -260,22 +260,24 @@ At Host A, the outgoing destination MAC is the local gateway's MAC, not the remo
 - A serial link may represent a traditional service-provider leased line; a LAN switch between routers does not by itself establish provider ownership.
 - IOS mode matters: configuration commands fail in user EXEC mode (`>`). Enter privileged EXEC mode using `enable` first. `no ip domain-lookup` avoids unwanted DNS lookups during CLI practice.
 
-## 10. Reproduction and scope
+## 10. Lab reproduction and scope
 
-1. Create the topology and attach serial modules as described above.
-2. Assign all addresses using the addressing table and enable the required interfaces.
-3. Set the DCE clock rate on R3 and configure the six static routes.
-4. Save each router's configuration using `copy running-config startup-config`.
-5. Test local gateways, end-to-end ICMP and HTTP; inspect TCP/HTTP events in Simulation Mode.
+To reproduce this lab:
 
-The lab intentionally focuses on Host A-to-Server 1 communication. Full reachability to all transit networks, Internet access, NAT, ACLs and dynamic routing are outside the completed scope. Final startup-config persistence for every router is not independently verified by the screenshots. The original `.pkt` file should be added to this repository by the lab author.
+1. Create the network topology and install the required serial interface modules.
+2. Configure IPv4 addresses and subnet masks according to the addressing table.
+3. Enable the required router interfaces.
+4. Configure the DCE clock rate on R3.
+5. Implement the six static routes for bidirectional communication.
+6. Save router configurations using `copy running-config startup-config`.
+7. Verify local and end-to-end connectivity using ICMP.
+8. Test HTTP communication from Host A to Server 1.
+9. Analyse Ethernet, IPv4, TCP and HTTP headers using Simulation Mode.
 
-## 11. Future improvements
+### Lab scope and limitations
 
-- Rebuild the same topology using single-area OSPF and compare learned routes with static routes.
-- Inspect ARP tables and capture every Ethernet hop, plus the serial HDLC frame.
-- Add complete routing to the ISP-side subnet and test reachability.
+This project focuses on end-to-end communication between Host A and Server 1. Internet connectivity, NAT, ACLs, dynamic routing and full reachability across all transit networks are outside the current project scope.
 
-## Reference
+Final startup configuration persistence for every router and individual MAC addresses at every intermediate hop have not been independently verified.
 
-*CCNA 200-301 Official Cert Guide, Volume 1, Second Edition* — study inspiration. The topology implementation, CLI outputs and packet analysis screenshots in this repository come from my own Packet Tracer lab; the original book question and illustration are not reproduced here.
+The Cisco Packet Tracer project file is included in this repository for reproduction and further experimentation.
