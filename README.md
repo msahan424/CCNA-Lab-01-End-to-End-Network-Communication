@@ -281,3 +281,40 @@ This project focuses on end-to-end communication between Host A and Server 1. In
 Final startup configuration persistence for every router and individual MAC addresses at every intermediate hop have not been independently verified.
 
 The Cisco Packet Tracer project file is included in this repository for reproduction and further experimentation.
+## 12. Technical skills demonstrated
+
+### Network Infrastructure
+- Network topology design
+- Cisco routers and Layer 2 switches
+- Ethernet and serial WAN connectivity
+- Physical interface configuration
+
+### IP Networking and Routing
+- IPv4 addressing and subnetting
+- Default gateway configuration
+- Static routing
+- Next-hop forwarding
+- Routing table analysis
+
+### Network Protocols
+- ARP
+- ICMP
+- TCP/IP
+- HTTP
+- Ethernet II
+- Cisco HDLC
+
+### Network Troubleshooting
+- Layer 1, Layer 2 and Layer 3 troubleshooting
+- Interface status verification
+- Routing failure diagnosis
+- End-to-end connectivity testing
+- Packet encapsulation and decapsulation
+- TCP three-way handshake analysis
+
+### Tools and Technologies
+- Cisco Packet Tracer
+- Cisco IOS CLI
+- Packet Tracer Simulation Mode
+- GitHub
+- Markdown documentation
