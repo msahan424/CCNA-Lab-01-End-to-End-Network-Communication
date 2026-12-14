@@ -55,7 +55,9 @@ clock rate 64000
 no shutdown
 end
 ```
+![DCE identification](06-dce-verification.png)
 
+![Clock configuration and neighbour ping](07-clock-rate-and-ping.png)
 
 ## 3. IPv4 addressing plan
 
@@ -125,7 +127,6 @@ I used `show ip route` to diagnose the failure. R2 had only connected and local 
 
 ![R2 routing table before static routes](12-r2-before-routing.png)
 
-This isolated the problem to Layer 3 routing rather than the local Ethernet connection. An earlier neighbour ping showed 80% success; initial ARP resolution is a plausible explanation, but it was not independently confirmed.
 
 This isolated the problem to Layer 3 routing rather than the local Ethernet connection. An earlier neighbour ping showed 80% success; initial ARP resolution is a plausible explanation, but it was not independently confirmed.
 
@@ -281,6 +282,14 @@ This project focuses on end-to-end communication between Host A and Server 1. In
 Final startup configuration persistence for every router and individual MAC addresses at every intermediate hop have not been independently verified.
 
 The Cisco Packet Tracer project file is included in this repository for reproduction and further experimentation.
+## 11. Future improvements
+
+- Implement single-area OSPF and compare dynamic routing with static routing.
+- Analyse ARP tables and MAC address forwarding at every Ethernet hop.
+- Capture and examine Cisco HDLC frames.
+- Extend routing to the ISP-side network.
+- Implement NAT, ACLs and additional network security controls.
+- 
 ## 12. Technical skills demonstrated
 
 ### Network Infrastructure
@@ -318,3 +327,10 @@ The Cisco Packet Tracer project file is included in this repository for reproduc
 - Packet Tracer Simulation Mode
 - GitHub
 - Markdown documentation
+## 13. Reference
+
+- CCNA 200-301 Official Cert Guide, Volume 1, Second Edition.
+- Cisco Packet Tracer.
+- Cisco IOS CLI.
+
+The network implementation, configuration outputs, troubleshooting results and packet analysis screenshots were produced during my own hands-on networking lab.
