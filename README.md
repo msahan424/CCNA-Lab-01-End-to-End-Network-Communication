@@ -11,7 +11,7 @@ I built this lab while studying the *CCNA 200-301 Official Cert Guide, Volume 1,
 
 ## 1. Network topology
 
-![Physical topology and cabling before interface configuration](screenshots/01-topology.png)
+![Physical topology](01-topology.png)
 
 The topology contains five Cisco 2911 routers (R2–R5 and ISP), three Cisco 2960-24TT switches, one PC and one server. The ISP is a simulated neighbouring router, not a real Internet connection.
 
