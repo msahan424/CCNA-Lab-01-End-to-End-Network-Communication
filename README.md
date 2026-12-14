@@ -113,13 +113,13 @@ copy running-config startup-config
 
 I tested local connectivity first. Host A reached R2 and Server 1 reached R5 with zero packet loss.
 
-![Host A gateway test](screenshots/05-host-gateway-ping.png)
+![Host A gateway test](05-host-gateway-ping.png)
 
-![Server gateway test](screenshots/10-server-gateway-ping.png)
+![Server gateway test](10-server-gateway-ping.png)
 
 However, the first end-to-end ping failed with `Destination host unreachable` from R2 (10.12.0.2).
 
-![Failed end-to-end ping before routing](screenshots/11-before-routing.png)
+![Failed end-to-end ping before routing](11-before-routing.png)
 
 I used `show ip route` to diagnose the failure. R2 had only connected and local routes, with no route to 10.5.0.0/24 and no default route.
 
